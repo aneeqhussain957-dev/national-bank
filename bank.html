@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Bank </title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+
+            color: #333;
+        }
+
+
+        .header {
+            background-color: #004d99;
+
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: #ffcc00;
+
+        }
+
+        .cta-button {
+            background-color: #ffcc00;
+            color: #004d99;
+            padding: 8px 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #e6b800;
+        }
+
+
+        .hero {
+            background-color: #e6f0ff;
+
+            padding: 100px 50px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            color: #004d99;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+
+        .features-container {
+            padding: 50px 50px;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            gap: 20px;
+        }
+
+        .feature-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            flex: 1;
+            min-width: 250px;
+            border-top: 4px solid #004d99;
+        }
+
+        .feature-box h4 {
+            color: #004d99;
+            margin-top: 15px;
+            font-size: 1.3em;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #222;
+            color: #ccc;
+            padding: 20px 50px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .footer a {
+            color: #ffcc00;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"> National Bank</a>
+        <nav class="nav">
+            <a href="#accounts">Accounts</a>
+            <a href="#loans">Loans</a>
+            <a href="#security">Security</a>
+            <a href="#" class="cta-button">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>National Bank is the best bank ever</h1>
+        <p>A bank is a **financial institution** licensed to accept **deposits** from the public and make **loans**. It
+            acts as an intermediary between those who have capital (depositors) and those who require capital
+            (borrowers). In addition to managing savings and offering credit, modern banks provide a wide range of
+            services, including money management, wealth creation tools, currency exchange, and secure digital platforms
+            for everyday **transactions** like bill payments and transfers. The primary function of a bank is to ensure
+            the **stability** and **liquidity** of money within the economy while helping individuals and businesses
+            achieve their financial goals..</p>
+        <a href="#" class="cta-button" style="font-size: 1.1em; padding: 15px 30px; border-radius: 30px;">Open a Free
+            Account Today</a>
+    </section>
+
+    <div style="text-align: center; padding-top: 50px;">
+
+    </div>
+
+    <section class="features-container">
+
+        <div class="feature-box">
+            <span style="font-size: 2.5em; color: #004d99;"></span>
+            <h4>Advanced Security</h4>
+            <p>256-bit encryption and multi-factor authentication keep your money safe.</p>
+        </div>
+
+        <div class="feature-box">
+            <span style="font-size: 2.5em; color: #004d99;"></span>
+            <h4>Mobile First</h4>
+            <p>Full control over your accounts, transfers, and bill payments from your phone.</p>
+        </div>
+
+        <div class="feature-box">
+            <span style="font-size: 2.5em; color: #004d99;"></span>
+            <h4>Instant Transfers</h4>
+            <p>Send and receive money instantly, anytime, with zero fees on domestic transfers.</p>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 National Bank. Member FDIC. All Rights Reserved.</p>
+        <p>
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms of Use</a> |
+            <a href="#">Careers</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
